@@ -1,0 +1,731 @@
+{
+  "title": "科技 / AI 资讯日报",
+  "date": "2026-12-13",
+  "subtitle": "过去 24 小时 · 自动去重 · 按重要度筛选",
+  "generated_at": "2026-12-13 22:17 Asia/Shanghai",
+  "stats": {
+    "articles": 35,
+    "sources": 18
+  },
+  "business_lesson": {
+    "title": "谁说了算：控股、实际控制人与一致行动人",
+    "category": "公司治理",
+    "summary": "用表决权而非只看持股比例，分清控股股东、实际控制人与一致行动人的权责利。",
+    "sections": [
+      "核心概念：控股股东是持股50%以上，或虽不足50%但表决权足以对股东会决议产生重大影响的股东；实际控制人是能实际支配公司行为的人；一致行动人通过协议等共同扩大表决权、统一行动。",
+      "为什么重要：股东会、董事会谁提名、谁表决，会影响公司资金使用、分红、关联交易等；分清三者可防止“名义股东”和“幕后控制人”混淆，保护小股东。",
+      "利益关系：控制权带来决策影响；收益通常按持股比例和章程分配；股东以出资为限承担风险。一致行动协议只安排表决，不自动转移分红权，也不免除董事高管勤勉义务。",
+      "常见误区：持股51%不等于可随意动用公司资金；未过50%也可能因表决权安排成为控股股东或实际控制人；一致行动人不是“同一个人”，责任仍按各自身份和协议判断。"
+    ],
+    "example": "虚构公司总股本1000万股：甲持400万股（40%），乙持150万股（15%），二者签一致行动协议，表决按甲意见，合计55%。甲可支配55%表决权，乙仍是独立股东；可分配利润100万元时，按持股分红甲40万元、乙15万元、其他股东45万元。若决策失误亏100万元，股东以出资为限承担，股权价值按比例缩水：甲约40万元、乙约15万元、其他约45万元。",
+    "question": "沿用案例：甲直接持股40%、乙15%，签一致行动协议合计55%并由甲统一表决。有人说“甲已是控股股东，所以分红也应按55%给甲”。这话对吗？",
+    "answer": "不对。第1步，控股与实际控制看能否支配足够表决权或重大影响，甲可支配55%表决权，可能被认定为控股股东或实际控制人，但需按当地规则和协议判断。第2步，分红默认按持股比例，除非章程或全体股东依法另有约定；一致行动协议只统一表决，不当然改变分红。第3步，亏损时股东以出资为限承担，股权价值按持股缩水：甲约40%、乙15%、其他45%。",
+    "disclaimer": "本课为通识教育，不构成投资、法律或会计建议；各地对控股股东、实际控制人、一致行动人的认定规则可能不同，具体应咨询持证专业人士。"
+  },
+  "highlights": [
+    {
+      "title": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs",
+      "url": "https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs",
+      "source": "TWIML",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题称 OpenAI 的 Jalapeño 以灵活性降低推理成本，原始摘要未提供技术形态与成本数据。",
+      "analysis": [
+        "核心事实：标题称 OpenAI 的 Jalapeño 项目以灵活性为策略来降低推理成本。",
+        "技术亮点：原始摘要未提供 Jalapeño 的技术形态、优化路径或成本数据。",
+        "信号意义：推理成本是 AI 服务规模化与经济性的关键变量，标题将其作为重点。",
+        "待验证事项：Jalapeño 指代什么、灵活性体现在何处、成本下降幅度均待原文确认。"
+      ],
+      "verdict": "选题切中推理成本痛点，但标题未展开技术细节，需警惕望文生义。"
+    },
+    {
+      "title": "2026 全球主流 AI 大模型实测盘点 潦草学者 昨天 14:40 Matrix精选",
+      "url": "https://sspai.com/post/120297",
+      "source": "少数派",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "文章标题称对 2026 全球主流 AI 大模型做实测盘点，但原始摘要未提供参测名单、方法与结论。",
+      "analysis": [
+        "核心事实：标题称文章对 2026 年全球主流 AI 大模型进行实测盘点。",
+        "价值判断：横评若公开测试方法、样本与评分标准才有参考价值；原始摘要未提供这些信息。",
+        "待验证事项：参测模型清单、测试任务、评分维度与结论均未提供。",
+        "用户影响：可作为选型线索，但不宜仅凭标题下结论。"
+      ],
+      "verdict": "实测盘点选题实用，但缺少摘要，无法判断其严谨性与结论可信度。"
+    },
+    {
+      "title": "Buying Tokens vs Building an AI Factory",
+      "url": "https://twimlai.com/podcast/twimlai/buying-tokens-vs-building-ai-factory",
+      "source": "TWIML",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题对比购买Tokens与自建AI工厂两条路径，原始摘要未提供成本、规模或适用条件。",
+      "analysis": [
+        "核心事实：TWIML标题对比“购买Tokens”与“自建AI工厂”；原始摘要未提供。",
+        "商业权衡：标题呈现采购外部算力或服务与自建AI基础设施两条路径，具体成本与门槛原始摘要未提供。",
+        "待验证事项：规模假设、总拥有成本、回报周期与适用条件均缺少材料。",
+        "用户影响：对AI基础设施决策者具议题价值，但现有材料不足以支持选型。",
+        "分析判断：标题把问题定位为投入方式选择，而非单纯技术优劣。"
+      ],
+      "verdict": "议题贴近AI基础设施决策，但无摘要无法比较采购与自建两条路线。"
+    },
+    {
+      "title": "Why AI Agents Put CPUs Back in the Conversation: Intel at AWS re:Invent 2026",
+      "url": "https://twimlai.com/articles/aws-reinvent-2026-intel-ai-agents-cpus",
+      "source": "TWIML",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题称 AI 智能体让 CPU 重回讨论，内容来自 Intel 在 AWS re:Invent 2026 的分享。",
+      "analysis": [
+        "核心事实：标题称 AI 智能体让 CPU 重回讨论，内容来自 Intel 在 AWS re:Invent 2026 的分享。",
+        "上下文对比：标题把 CPU 重新放回 AI 智能体的算力讨论中，与常见聚焦加速器的叙事形成对照。",
+        "待验证事项：具体智能体负载、CPU 参与方式与性能对比数据，原始摘要未提供。",
+        "信号意义：若智能体工作负载确实改变算力配比，服务器 CPU 的定位可能被重新评估，但标题仅为厂商分享观点。"
+      ],
+      "verdict": "厂商在行业大会抛出的议题值得跟踪，但需区分观点与实测证据。"
+    },
+    {
+      "title": "Why AI Agent Benchmarks Are Harder Than They Look",
+      "url": "https://twimlai.com/articles/rubik-pi-3-agent-benchmarking-problem",
+      "source": "TWIML",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题讨论 AI 智能体基准测试为何比看起来更难，原始摘要未提供具体基准与难点说明。",
+      "analysis": [
+        "核心事实：标题提出 AI 智能体基准测试比表面看起来更难。",
+        "价值判断：基准测试直接影响对智能体能力的比较与选型，难度被低估会削弱结论可信度。",
+        "待验证事项：文章所指的具体基准、难点类型与案例，原始摘要未提供。",
+        "信号意义：智能体评测设计本身成为值得讨论的议题，评测可信度可能比分数更关键。"
+      ],
+      "verdict": "议题切中评测痛点，但缺少摘要无法判断其论据是否充分。"
+    },
+    {
+      "title": "Implementing Federated Learning to enhance Agentic AI",
+      "url": "https://practicalai.show/380",
+      "source": "Practical AI",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题指向在智能体AI中落地联邦学习，原始摘要未提供具体方法、数据或效果。",
+      "analysis": [
+        "核心事实：标题为“Implementing Federated Learning to enhance Agentic AI”，来源Practical AI；原始摘要未提供。",
+        "技术亮点：标题指向用联邦学习增强智能体AI，但具体架构、训练方式和隐私机制原始摘要未提供。",
+        "务实落地：是否已有部署场景、数据条件与工程限制，原始摘要未提供。",
+        "待验证事项：效果提升、通信开销、隐私收益与可复现性均缺少材料支撑。"
+      ],
+      "verdict": "标题给出明确技术组合方向，但缺少摘要，无法评估其真实进展与落地价值。"
+    },
+    {
+      "title": "AI's Production Era Is An Infrastructure Story",
+      "url": "https://twimlai.com/articles/hpe-discover-2026-ai-production-era-infrastructure-story",
+      "source": "TWIML",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "TWIML 单集标题称 AI 已进入“生产时代”，并把这一叙事定义为基础设施故事；原始摘要未提供具体论点、案例与数据。",
+      "analysis": [
+        "核心事实：仅有标题与来源（TWIML），原始摘要为空，嘉宾、时长、论据均无法确认。",
+        "信号意义：标题把 AI 生产化与基础设施并列，话题重心可能从模型能力转向算力、部署与运维；此为对标题的解读，非原文结论。",
+        "待验证事项：“生产时代”的判定标准、覆盖行业与时间点，原始摘要未提供。",
+        "分析判断：这类叙事天然利好基础设施供给方，但材料不足以支撑任何因果或市场结论。"
+      ],
+      "verdict": "标题能读出议题方向，读不出可核验细节；引用前需补原文。"
+    },
+    {
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等 少数派编辑部 12/10 派早报",
+      "url": "https://sspai.com/post/120288",
+      "source": "少数派",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "少数派早报提及 OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等动态，原始摘要未提供具体细节。",
+      "analysis": [
+        "核心事实：标题显示这是少数派 12/10 早报，涵盖 OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等动态。",
+        "待验证事项：原始摘要未提供，邮箱功能、模型名称与能力均无法核实。",
+        "用户影响：早报适合快速扫览，具体产品变化需查阅原文或官方说明。",
+        "信号意义：标题同时出现产品入口与模型发布，反映 AI 产品化与模型迭代并行。"
+      ],
+      "verdict": "标题只给线索，未给细节；作为早报索引可用，单条新闻价值需原文补足。"
+    },
+    {
+      "title": "Building AI That Can Reason Under Uncertainty",
+      "url": "https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty",
+      "source": "TWIML",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题聚焦构建能在不确定性下推理的AI，原始摘要未提供方法、基准或结果。",
+      "analysis": [
+        "核心事实：TWIML标题聚焦“构建能在不确定性下推理的AI”；原始摘要未提供。",
+        "技术亮点：标题指向不确定性推理能力，但方法、任务类型和评测方式原始摘要未提供。",
+        "务实落地：适用场景、可靠性边界与部署条件原始摘要未提供。",
+        "待验证事项：与既有推理方法的对比、基准成绩和失败案例均缺少材料。",
+        "分析判断：这是AI能力研究的核心议题之一，但标题不足以证明已取得突破。"
+      ],
+      "verdict": "议题重要，然而缺少摘要，无法判断其技术路线与实证程度。"
+    },
+    {
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告 纳兰音韵 10:48 Matrix精选",
+      "url": "https://sspai.com/post/118271",
+      "source": "少数派",
+      "published_at": "2026-12-13 22:17（时间近似）",
+      "summary": "标题提出“购买的设备是否真正属于我们”的消费者观察；原始摘要未提供具体设备、案例与结论。",
+      "analysis": [
+        "核心事实：标题提出“购买的设备是否真正属于我们”的消费者观察；原始摘要未提供具体设备、案例与结论。",
+        "分析判断：这是以普通消费者视角审视设备归属感的选题，具体论证强度需看原文。",
+        "待验证事项：文中涉及的产品类型、争议表现和作者建议，原始摘要未提供。",
+        "用户影响：若读者关心自己购买设备的使用与控制边界，该标题具备议题价值，但材料不足无法给出结论。"
+      ],
+      "verdict": "标题切中数码消费中的归属疑问，但缺少摘要，无法判断其案例与论证是否扎实。"
+    }
+  ],
+  "domains": [
+    {
+      "name": "AI",
+      "description": "ai / 人工智能 / 大模型",
+      "articles": [
+        {
+          "title": "2026 全球主流 AI 大模型实测盘点 潦草学者 昨天 14:40 Matrix精选",
+          "url": "https://sspai.com/post/120297",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "文章标题称对 2026 全球主流 AI 大模型做实测盘点，但原始摘要未提供参测名单、方法与结论。",
+          "analysis": [
+            "核心事实：标题称文章对 2026 年全球主流 AI 大模型进行实测盘点。",
+            "价值判断：横评若公开测试方法、样本与评分标准才有参考价值；原始摘要未提供这些信息。",
+            "待验证事项：参测模型清单、测试任务、评分维度与结论均未提供。",
+            "用户影响：可作为选型线索，但不宜仅凭标题下结论。"
+          ],
+          "verdict": "实测盘点选题实用，但缺少摘要，无法判断其严谨性与结论可信度。"
+        },
+        {
+          "title": "AI 时代，孩子还需要培养阅读能力吗？ 朱近野 前天 10:45 Matrix精选",
+          "url": "https://sspai.com/post/118462",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "文章标题追问AI时代孩子是否仍需培养阅读能力，原始摘要未提供作者论点与论据。",
+          "analysis": [
+            "核心事实：少数派刊载朱近野文章，标题追问AI时代孩子是否仍需培养阅读能力；原始摘要未提供。",
+            "媒体/作者声称：标题以问句呈现议题，未在现有材料中给出结论。",
+            "分析判断：这属于AI时代教育目标的讨论，标题本身不等于论证。",
+            "待验证事项：作者论据、案例、对阅读价值的判断及建议，原始摘要未提供。",
+            "用户影响：家长与教育读者可能被议题吸引，但无法据此形成行动建议。"
+          ],
+          "verdict": "标题切中AI与教育的张力，但现有材料只够识别议题，不足以下结论。"
+        },
+        {
+          "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等 少数派编辑部 12/10 派早报",
+          "url": "https://sspai.com/post/120288",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "少数派早报提及 OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等动态，原始摘要未提供具体细节。",
+          "analysis": [
+            "核心事实：标题显示这是少数派 12/10 早报，涵盖 OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等动态。",
+            "待验证事项：原始摘要未提供，邮箱功能、模型名称与能力均无法核实。",
+            "用户影响：早报适合快速扫览，具体产品变化需查阅原文或官方说明。",
+            "信号意义：标题同时出现产品入口与模型发布，反映 AI 产品化与模型迭代并行。"
+          ],
+          "verdict": "标题只给线索，未给细节；作为早报索引可用，单条新闻价值需原文补足。"
+        },
+        {
+          "title": "The Hidden Attention Tax in AI Video Generation",
+          "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题提出AI视频生成存在“隐藏的注意力税”，原始摘要未提供其定义、测量或影响。",
+          "analysis": [
+            "核心事实：TWIML标题提出AI视频生成中的“隐藏注意力税”；原始摘要未提供。",
+            "技术亮点：标题暗示注意力相关成本或开销问题，但定义、测量方法和优化手段原始摘要未提供。",
+            "务实落地：该成本是否影响推理速度、费用或产品质量，原始摘要未提供。",
+            "待验证事项：所谓“税”的量化证据、适用模型与对比基准均缺少材料。",
+            "信号意义：若后续材料充分，可能提醒关注视频生成中被忽视的注意力开销；当前仅为标题线索。"
+          ],
+          "verdict": "概念有提醒价值，但在无摘要情况下不能确认“注意力税”具体指什么。"
+        },
+        {
+          "title": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs",
+          "url": "https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题称 OpenAI 的 Jalapeño 以灵活性降低推理成本，原始摘要未提供技术形态与成本数据。",
+          "analysis": [
+            "核心事实：标题称 OpenAI 的 Jalapeño 项目以灵活性为策略来降低推理成本。",
+            "技术亮点：原始摘要未提供 Jalapeño 的技术形态、优化路径或成本数据。",
+            "信号意义：推理成本是 AI 服务规模化与经济性的关键变量，标题将其作为重点。",
+            "待验证事项：Jalapeño 指代什么、灵活性体现在何处、成本下降幅度均待原文确认。"
+          ],
+          "verdict": "选题切中推理成本痛点，但标题未展开技术细节，需警惕望文生义。"
+        },
+        {
+          "title": "Building AI That Can Reason Under Uncertainty",
+          "url": "https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题聚焦构建能在不确定性下推理的AI，原始摘要未提供方法、基准或结果。",
+          "analysis": [
+            "核心事实：TWIML标题聚焦“构建能在不确定性下推理的AI”；原始摘要未提供。",
+            "技术亮点：标题指向不确定性推理能力，但方法、任务类型和评测方式原始摘要未提供。",
+            "务实落地：适用场景、可靠性边界与部署条件原始摘要未提供。",
+            "待验证事项：与既有推理方法的对比、基准成绩和失败案例均缺少材料。",
+            "分析判断：这是AI能力研究的核心议题之一，但标题不足以证明已取得突破。"
+          ],
+          "verdict": "议题重要，然而缺少摘要，无法判断其技术路线与实证程度。"
+        },
+        {
+          "title": "AI's Production Era Is An Infrastructure Story",
+          "url": "https://twimlai.com/articles/hpe-discover-2026-ai-production-era-infrastructure-story",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "TWIML 单集标题称 AI 已进入“生产时代”，并把这一叙事定义为基础设施故事；原始摘要未提供具体论点、案例与数据。",
+          "analysis": [
+            "核心事实：仅有标题与来源（TWIML），原始摘要为空，嘉宾、时长、论据均无法确认。",
+            "信号意义：标题把 AI 生产化与基础设施并列，话题重心可能从模型能力转向算力、部署与运维；此为对标题的解读，非原文结论。",
+            "待验证事项：“生产时代”的判定标准、覆盖行业与时间点，原始摘要未提供。",
+            "分析判断：这类叙事天然利好基础设施供给方，但材料不足以支撑任何因果或市场结论。"
+          ],
+          "verdict": "标题能读出议题方向，读不出可核验细节；引用前需补原文。"
+        },
+        {
+          "title": "Why AI Agent Benchmarks Are Harder Than They Look",
+          "url": "https://twimlai.com/articles/rubik-pi-3-agent-benchmarking-problem",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题讨论 AI 智能体基准测试为何比看起来更难，原始摘要未提供具体基准与难点说明。",
+          "analysis": [
+            "核心事实：标题提出 AI 智能体基准测试比表面看起来更难。",
+            "价值判断：基准测试直接影响对智能体能力的比较与选型，难度被低估会削弱结论可信度。",
+            "待验证事项：文章所指的具体基准、难点类型与案例，原始摘要未提供。",
+            "信号意义：智能体评测设计本身成为值得讨论的议题，评测可信度可能比分数更关键。"
+          ],
+          "verdict": "议题切中评测痛点，但缺少摘要无法判断其论据是否充分。"
+        },
+        {
+          "title": "E383 · 54:51 AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+          "url": "https://practicalai.show/383",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "Practical AI 第383期，标题标注时长54分51秒，主题是以日常语言讲模型量化；原始摘要未提供嘉宾、位宽方案与实测结果。",
+          "analysis": [
+            "核心事实：标题含期号 E383、时长 54:51，以及“4 Bits or Less”“量化”等字样；原始摘要未提供任何正文内容。",
+            "技术亮点：标题暗示讨论围绕低位宽量化展开，具体方法、精度损失与硬件收益原始摘要未提供。",
+            "用户影响：若节目确为科普向，可能降低非算法岗位理解量化概念的门槛；此点仅由标题的“如何在聚会上谈论量化”措辞推测。",
+            "待验证事项：嘉宾身份、是否含基准测试、是否涉及端侧部署，均原始摘要未提供。"
+          ],
+          "verdict": "选题切口讨巧，但除期号与时长外无可确认信息，暂不宜作技术判断。"
+        },
+        {
+          "title": "E381 · 44:55 Building Human-Centered AI",
+          "url": "https://practicalai.show/381",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "Practical AI 第381期，标题标注时长44分55秒，主题为“以人为中心的 AI”；原始摘要未提供嘉宾、案例与具体主张。",
+          "analysis": [
+            "核心事实：标题含期号 E381 与时长 44:55，主题词为“Human-Centered AI”；原始摘要为空。",
+            "上下文对比：与同一节目的量化一期并列看，选题横跨“工程细节”与“人本价值”两端，但两期实际内容均未提供。",
+            "待验证事项：“以人为中心”指设计流程、评估标准还是治理框架，原始摘要未提供，无法判断其与常见提法的差别。",
+            "分析判断：该表述在业界已被广泛使用，缺乏原文时不宜假定其包含新的方法或结论。"
+          ],
+          "verdict": "一个高频口号式标题；没有摘要，就无法区分它是价值宣示还是可操作方法论。"
+        },
+        {
+          "title": "Implementing Federated Learning to enhance Agentic AI",
+          "url": "https://practicalai.show/380",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题指向在智能体AI中落地联邦学习，原始摘要未提供具体方法、数据或效果。",
+          "analysis": [
+            "核心事实：标题为“Implementing Federated Learning to enhance Agentic AI”，来源Practical AI；原始摘要未提供。",
+            "技术亮点：标题指向用联邦学习增强智能体AI，但具体架构、训练方式和隐私机制原始摘要未提供。",
+            "务实落地：是否已有部署场景、数据条件与工程限制，原始摘要未提供。",
+            "待验证事项：效果提升、通信开销、隐私收益与可复现性均缺少材料支撑。"
+          ],
+          "verdict": "标题给出明确技术组合方向，但缺少摘要，无法评估其真实进展与落地价值。"
+        },
+        {
+          "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
+          "url": "https://practicalai.show/379",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "Practical AI 发布“中西部 AI 峰会”系列第二部分，标题显示为峰会内容合辑；原始摘要未提供举办时间、地点、讲者与议题。",
+          "analysis": [
+            "核心事实：标题指明为 Midwest AI Summit 的第二部分，来源为 Practical AI；其余信息原始摘要未提供。",
+            "信号意义：区域型 AI 会议被做成系列节目，可能反映地方性技术社群的活跃度；此为由标题做的推断。",
+            "待验证事项：五条素材的发布时间完全相同，疑为批量抓取，各条时效性与实际发布顺序无法判断。",
+            "分析判断：作为系列第二集，单独一条的信息价值有限，需与第一部分合并才有完整图景，而该部分未在材料中。"
+          ],
+          "verdict": "合辑类内容离开摘要几乎无法转述，只能确认“存在这样一期节目”。"
+        },
+        {
+          "title": "Education is Failing our Students",
+          "url": "https://practicalai.show/posts/education-is-failing-our-students",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "Practical AI 单集标题直指“教育正在辜负学生”；原始摘要未提供论证、数据，也未说明 AI 在其中的具体角色。",
+          "analysis": [
+            "核心事实：仅有断言式标题与节目来源，原始摘要为空，论据与受访者均未提供。",
+            "上下文对比：该集出自 AI 播客而非教育媒体，因此“与 AI 相关”只是由发布渠道推断，标题本身未提 AI。",
+            "待验证事项：批评指向课程、评价体系还是技术投入，“辜负”的具体对象与证据，原始摘要未提供。",
+            "分析判断：标题立场鲜明但信息密度低，在缺少摘要时不宜转述其结论，更不宜引申为政策或产业因果。"
+          ],
+          "verdict": "标题是观点而非事实；没有摘要，任何转述都会变成替节目下结论。"
+        }
+      ]
+    },
+    {
+      "name": "芯片与硬件",
+      "description": "芯片 / 半导体 / gpu",
+      "articles": [
+        {
+          "title": "Why AI Agents Put CPUs Back in the Conversation: Intel at AWS re:Invent 2026",
+          "url": "https://twimlai.com/articles/aws-reinvent-2026-intel-ai-agents-cpus",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题称 AI 智能体让 CPU 重回讨论，内容来自 Intel 在 AWS re:Invent 2026 的分享。",
+          "analysis": [
+            "核心事实：标题称 AI 智能体让 CPU 重回讨论，内容来自 Intel 在 AWS re:Invent 2026 的分享。",
+            "上下文对比：标题把 CPU 重新放回 AI 智能体的算力讨论中，与常见聚焦加速器的叙事形成对照。",
+            "待验证事项：具体智能体负载、CPU 参与方式与性能对比数据，原始摘要未提供。",
+            "信号意义：若智能体工作负载确实改变算力配比，服务器 CPU 的定位可能被重新评估，但标题仅为厂商分享观点。"
+          ],
+          "verdict": "厂商在行业大会抛出的议题值得跟踪，但需区分观点与实测证据。"
+        }
+      ]
+    },
+    {
+      "name": "机器人与具身",
+      "description": "机器人 / 具身 / 自动驾驶",
+      "articles": []
+    },
+    {
+      "name": "科技商业与创投",
+      "description": "融资 / 估值 / ipo",
+      "articles": [
+        {
+          "title": "派早报：小米推出多款新品等 少数派编辑部 前天 08:43 派早报",
+          "url": "https://sspai.com/post/120372",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "一日一技｜借 ESP8266 实现 NAS 远程开机 Leshao 12/10 Matrix精选",
+          "url": "https://sspai.com/post/117393",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南 烟酸Niacin 12/10",
+          "url": "https://sspai.com/post/93614",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "入冬之后，哪件小物件或环境改动明显提升了你的宅家幸福感？ 一派讨论 点击了解详情",
+          "url": "https://sspai.com/bullet/1796096727",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Buying Tokens vs Building an AI Factory",
+          "url": "https://twimlai.com/podcast/twimlai/buying-tokens-vs-building-ai-factory",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题对比购买Tokens与自建AI工厂两条路径，原始摘要未提供成本、规模或适用条件。",
+          "analysis": [
+            "核心事实：TWIML标题对比“购买Tokens”与“自建AI工厂”；原始摘要未提供。",
+            "商业权衡：标题呈现采购外部算力或服务与自建AI基础设施两条路径，具体成本与门槛原始摘要未提供。",
+            "待验证事项：规模假设、总拥有成本、回报周期与适用条件均缺少材料。",
+            "用户影响：对AI基础设施决策者具议题价值，但现有材料不足以支持选型。",
+            "分析判断：标题把问题定位为投入方式选择，而非单纯技术优劣。"
+          ],
+          "verdict": "议题贴近AI基础设施决策，但无摘要无法比较采购与自建两条路线。"
+        },
+        {
+          "title": "Google's Been Cooking: A Busy Fall for Gemini and Google Cloud",
+          "url": "https://twimlai.com/articles/googles-been-cooking-busy-fall-gemini-cloud",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Work With Us",
+          "url": "https://twimlai.com/workwithus",
+          "source": "TWIML",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Contact Page",
+          "url": "https://lexfridman.com/contact",
+          "source": "Lex Fridman",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Show notes · Transcript",
+          "url": "https://practicalai.show/384",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "E382 · 56:26 Humans in a Post-Human World",
+          "url": "https://practicalai.show/382",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "All 384 episodes",
+          "url": "https://practicalai.show/episodes",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Chris's profile",
+          "url": "https://practicalai.show/hosts/chris-benson",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Daniel's profile",
+          "url": "https://practicalai.show/hosts/daniel-whitenack",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Suggest a guest",
+          "url": "https://practicalai.show/guests/suggest",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Guest instructions",
+          "url": "https://practicalai.show/guests/instructions",
+          "source": "Practical AI",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Submit Guest Ideas",
+          "url": "https://ai-podcast.nvidia.com",
+          "source": "NVIDIA AI Podcast",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        }
+      ]
+    },
+    {
+      "name": "效率与数码生活",
+      "description": "iphone / ipad / mac",
+      "articles": [
+        {
+          "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告 纳兰音韵 10:48 Matrix精选",
+          "url": "https://sspai.com/post/118271",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题提出“购买的设备是否真正属于我们”的消费者观察；原始摘要未提供具体设备、案例与结论。",
+          "analysis": [
+            "核心事实：标题提出“购买的设备是否真正属于我们”的消费者观察；原始摘要未提供具体设备、案例与结论。",
+            "分析判断：这是以普通消费者视角审视设备归属感的选题，具体论证强度需看原文。",
+            "待验证事项：文中涉及的产品类型、争议表现和作者建议，原始摘要未提供。",
+            "用户影响：若读者关心自己购买设备的使用与控制边界，该标题具备议题价值，但材料不足无法给出结论。"
+          ],
+          "verdict": "标题切中数码消费中的归属疑问，但缺少摘要，无法判断其案例与论证是否扎实。"
+        },
+        {
+          "title": "如何看待可穿戴设备给出的健康建议？ 鸿苓 昨天 15:53 会员内容",
+          "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "文章讨论如何看待可穿戴设备给出的健康建议；原始摘要未提供设备、建议类型或作者结论。",
+          "analysis": [
+            "核心事实：文章讨论如何看待可穿戴设备给出的健康建议；原始摘要未提供设备、建议类型或作者结论。",
+            "分析判断：标题把可穿戴设备的健康建议作为需要审视的对象，而非直接采纳。",
+            "待验证事项：建议的依据、准确性、适用人群与风险提示，原始摘要未提供。",
+            "用户影响：读者可能关心健康建议的参考价值，但现有材料不足以评估。"
+          ],
+          "verdict": "议题与可穿戴用户相关，但缺少摘要，无法评价其证据与建议。"
+        },
+        {
+          "title": "本周看什么 | 最近值得一看的 11 部作品 少数派编辑部 前天 18:43",
+          "url": "https://sspai.com/post/120420",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "标题称少数派编辑部选出近期值得一看的11部作品；原始摘要未提供作品名单、类型与推荐理由。",
+          "analysis": [
+            "核心事实：标题称少数派编辑部选出近期值得一看的11部作品；原始摘要未提供作品名单、类型与推荐理由。",
+            "分析判断：这是一篇内容推荐清单，科技新闻属性较弱，更适合作为文化生活消费参考。",
+            "待验证事项：11部作品的具体名称、推荐标准和适用读者，原始摘要未提供。",
+            "用户影响：可为读者提供片单线索，但需打开原文确认是否匹配兴趣。"
+          ],
+          "verdict": "属于内容推荐而非技术报道，摘要缺失下只能确认选题形态。"
+        },
+        {
+          "title": "「年度总结季」开始了，今年最让你意外的一组使用数据是什么？ 一派投票 点击了解详情",
+          "url": "https://sspai.com/bullet/1796096124",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "少数派发起“年度总结季”投票，提问今年最意外的一组使用数据；原始摘要未提供选项、参与方式与结果。",
+          "analysis": [
+            "核心事实：少数派发起“年度总结季”投票，提问今年最意外的一组使用数据；原始摘要未提供选项、参与方式与结果。",
+            "分析判断：这是社区互动型内容，重点在收集读者年度数据体验，而非发布独立调查结论。",
+            "待验证事项：投票选项、样本规模与统计结果，原始摘要未提供。",
+            "信号意义：标题显示该媒体在年末组织读者回顾使用数据，但具体影响不明。"
+          ],
+          "verdict": "投票型互动选题，信息量取决于结果披露；摘要未提供，暂不宜过度解读。"
+        },
+        {
+          "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案 Vanilla 前天 15:00",
+          "url": "https://sspai.com/post/84834",
+          "source": "少数派",
+          "published_at": "2026-12-13 22:17（时间近似）",
+          "summary": "文章面向 Things 缺少 Windows 客户端的问题，分享一套跨生态使用方案；原始摘要未提供具体工具、步骤与限制。",
+          "analysis": [
+            "核心事实：标题提出 Things 没有 Windows 客户端的问题，并称分享一套跨生态解决方案；原始摘要未提供工具、步骤与限制。",
+            "分析判断：这是面向具体生产力工具缺口的经验型方案，实用性需看原文细节。",
+            "务实落地：若方案可复现，可能帮助受同一客户端缺失困扰的用户；材料不足无法确认。",
+            "待验证事项：方案是否依赖其他服务、是否稳定、成本与数据同步方式，原始摘要未提供。",
+            "用户影响：对受同一问题困扰的读者有参考价值，但需自行验证可行性。"
+          ],
+          "verdict": "选题务实，切中跨生态使用痛点；方案是否通用与稳定仍需原文确认。"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "source": "新智元",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "机器之心",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "极客公园",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.geekpark.net/"
+    },
+    {
+      "source": "钛媒体",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "智东西",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "雷峰网",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "36氪",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "虎嗅",
+      "reason": "ConnectionError: HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
+    },
+    {
+      "source": "少数派",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "TWIML",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "Lex Fridman",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "Practical AI",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "AI in Business",
+      "reason": "RuntimeError: 站点重定向到了非预期域名 rss.libsyn.com"
+    },
+    {
+      "source": "AI Today",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.pmi.org/ai-today-podcast"
+    },
+    {
+      "source": "Data Skeptic",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "NVIDIA AI Podcast",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    }
+  ]
+}
