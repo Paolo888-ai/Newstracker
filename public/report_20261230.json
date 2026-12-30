@@ -1,0 +1,696 @@
+{
+  "title": "科技 / AI 资讯日报",
+  "date": "2026-12-30",
+  "subtitle": "过去 24 小时 · 自动去重 · 按重要度筛选",
+  "generated_at": "2026-12-30 15:45 Asia/Shanghai",
+  "stats": {
+    "articles": 34,
+    "sources": 18
+  },
+  "business_lesson": {
+    "title": "收入、利润与现金流：三个口袋不是一回事",
+    "category": "财务基础",
+    "summary": "讲清收入、利润、现金流三个口径，用咖啡店案例说明账面盈利与现金短缺的差异。",
+    "sections": [
+      "核心概念：收入按权责发生制在交付商品或履约时确认，不等于收到钱；利润=收入-成本费用，折旧等非现金费用也会影响利润；现金流是现金实际流入和流出。三者口径不同。",
+      "为什么重要：利润表看经营成果，现金流量表看生存能力。有利润无现金，可能因应收账款、存货或扩张；有现金无利润，可能因预收款或借款。短期偿债和发工资靠现金。",
+      "利益关系：股东分享利润但承担经营风险；员工和房东需要现金工资租金；供应商有收款权利；客户预付款后小林有履约责任；银行更看现金流偿债能力。",
+      "常见误区：收入增长不等于赚钱；利润不等于现金；预收款不是当期收入而是负债；折旧不是现金支出；赊销有坏账风险。"
+    ],
+    "example": "小林开咖啡店。1月给A公司送100杯咖啡，每杯20元，确认收入2000元；原料成本600元（300元已付、300元赊购未付）、人工400元、房租500元、折旧100元，利润=2000-600-400-500-100=400元。月底A公司付1200元，欠800元；现金=收1200-人工400-房租500-原料300=0元。A公司欠款有付款责任，小林有收款权利并承担坏账风险；小林欠供应商300元，供应商有收款权利。",
+    "question": "沿用案例：若2月小林收回A公司欠款800元，支付供应商300元，没有其他交易，2月利润和经营现金流各是多少？为什么？",
+    "answer": "①1月已确认收入2000元，2月收回欠款只是收回应收账款，不新增收入。②2月支付欠供应商款只是清偿应付账款，不新增成本费用。③因此2月利润=0元；经营现金流=现金流入800-现金流出300=+500元。④这说明利润按权责发生制、现金流按收付实现制，同一笔业务跨月影响不同。",
+    "disclaimer": "本课为一般性财务通识，不构成投资、法律或会计意见；各地会计准则、税法及监管规则可能不同，具体请咨询持证专业人士。"
+  },
+  "highlights": [
+    {
+      "title": "How Self-Improving AI Bends the Cost-Quality Curve",
+      "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+      "source": "TWIML",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "TWIML 标题显示，本期探讨自我改进型 AI 如何改变成本与质量的曲线；原始摘要未提供，具体机制和证据无法确认。",
+      "analysis": [
+        "核心事实：TWIML 标题显示，本期主题为自我改进型 AI 如何“弯曲”成本-质量曲线。",
+        "技术亮点：标题指向自我改进与成本质量权衡，但原始摘要未提供算法、反馈回路、基准或成本数据。",
+        "待验证事项：所谓自我改进是训练阶段、推理阶段还是产品迭代，节目中的证据强度需查原文确认。",
+        "信号意义：成本与质量能否兼得是 AI 应用落地的关键问题，该标题显示行业在讨论这一权衡；具体结论待验证。"
+      ],
+      "verdict": "议题切中 AI 落地的成本质量矛盾，但标题不足以证明自我改进带来多少真实收益。"
+    },
+    {
+      "title": "E384 · 46:19 Building Safer AI Agents: Zero Trust & Risk Management",
+      "url": "https://practicalai.show/384",
+      "source": "Practical AI",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "Practical AI 播客单集标题显示，本期讨论如何构建更安全的 AI 智能体，涉及零信任与风险管理；原始摘要未提供。",
+      "analysis": [
+        "核心事实：标题显示这是 Practical AI 的一期播客，主题为构建更安全的 AI 智能体，并提到零信任与风险管理。",
+        "技术亮点：标题给出“零信任”和“风险管理”两个方向，但原始摘要未提供具体架构、工具或实施方法。",
+        "待验证事项：节目中的嘉宾背景、案例、效果数据与适用边界均需查原始音频或文字稿确认。",
+        "信号意义：智能体安全治理进入工程讨论视野，属于分析判断，不能由标题推断行业成熟度。"
+      ],
+      "verdict": "标题切中智能体安全治理痛点，但细节全在音频里，不能据标题推断方案成效。"
+    },
+    {
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 少数派编辑部 07:54 派早报",
+      "url": "https://sspai.com/post/121914",
+      "source": "少数派",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "少数派早报提及摩尔线程发布MTT S180显卡等多款新品，并收录“2027年两新政策公布”等条目；原始摘要未提供。",
+      "analysis": [
+        "核心事实：标题显示摩尔线程发布MTT S180显卡等多款新品，并提及“2027年两新政策公布”；具体内容原始摘要未提供。",
+        "技术亮点：标题未给出MTT S180的架构、显存、功耗或性能参数，无法提炼技术细节。",
+        "待验证事项：新品规格、价格、上市时间及“两新政策”的具体所指均需原始材料核实。",
+        "信号意义：若标题所述新品发布属实，显示国产GPU产品线继续扩展；市场影响仅凭标题无法判断。"
+      ],
+      "verdict": "发布信息可作线索，规格与政策细节仍待原文确认。"
+    },
+    {
+      "title": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs",
+      "url": "https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs",
+      "source": "TWIML",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "TWIML文章标题称OpenAI的Jalapeño押注灵活性以降低推理成本；原始摘要未提供。",
+      "analysis": [
+        "核心事实：标题称OpenAI的Jalapeño押注灵活性以降低推理成本，原始摘要未提供。",
+        "技术亮点：文章主题指向推理成本优化，但具体技术路线、模型或系统设计未提供。",
+        "待验证事项：Jalapeño是什么、灵活性如何实现、成本降幅多少均原始摘要未提供。",
+        "价值判断：若降本主张成立，可能影响AI推理部署成本；材料不足以验证效果。"
+      ],
+      "verdict": "推理降本是真问题，标题之外的技术细节仍需核实。"
+    },
+    {
+      "title": "Why AI Agents Put CPUs Back in the Conversation: Intel at AWS re:Invent 2026",
+      "url": "https://twimlai.com/articles/aws-reinvent-2026-intel-ai-agents-cpus",
+      "source": "TWIML",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "TWIML标题讨论AI智能体为何让CPU重回讨论焦点，并关联英特尔在AWS re:Invent 2026的分享；原始摘要未提供。",
+      "analysis": [
+        "核心事实：标题讨论AI智能体为何让CPU重回讨论焦点，并指向英特尔在AWS re:Invent 2026的分享；原始摘要未提供。",
+        "技术亮点：标题暗示AI Agent负载可能改变CPU角色，但架构、数据与案例未提供。",
+        "信号意义：若论点成立，AI基础设施评估不应只看GPU；这属于基于标题的分析判断。",
+        "待验证事项：具体应用场景、性能对比及英特尔方案细节原始摘要未提供。"
+      ],
+      "verdict": "CPU回归AI讨论值得关注，但需文章证据支撑。"
+    },
+    {
+      "title": "Implementing Federated Learning to enhance Agentic AI",
+      "url": "https://practicalai.show/380",
+      "source": "Practical AI",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "Practical AI 标题显示，本期讨论用联邦学习增强智能体 AI；原始摘要未提供，具体实现方式与效果无法确认。",
+      "analysis": [
+        "核心事实：标题显示该播客单集主题为“实施联邦学习以增强智能体 AI”。",
+        "技术亮点：标题把联邦学习与智能体 AI 结合，但原始摘要未提供模型、数据分布、隐私机制或实验设置。",
+        "待验证事项：是否涉及真实部署、性能提升幅度及合规收益，原始摘要均未提供。",
+        "价值判断：若落地，可能回应数据隔离与协作训练需求；这是基于标题的分析，并非节目结论。"
+      ],
+      "verdict": "方向值得关注，但标题之外缺证据，联邦学习能否增强智能体仍待原文验证。"
+    },
+    {
+      "title": "Why AI Agent Benchmarks Are Harder Than They Look",
+      "url": "https://twimlai.com/articles/rubik-pi-3-agent-benchmarking-problem",
+      "source": "TWIML",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "TWIML文章标题指出AI智能体基准测试比表面更难；原始摘要未提供具体原因、数据或结论。",
+      "analysis": [
+        "核心事实：标题指出AI智能体基准测试比表面更难，原始摘要未提供具体原因或数据。",
+        "疑问解答：标题未说明难点来自任务设计、评测方法还是结果解释。",
+        "待验证事项：涉及的基准名称、测试对象、失败案例及结论均需原文核实。",
+        "价值判断：提醒关注Agent评测可信度有信号意义，但不能据此断言现有基准失效。"
+      ],
+      "verdict": "评测方法学值得追问，标题不足以支持具体结论。"
+    },
+    {
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标 少数派00382289 10:13 Matrix精选",
+      "url": "https://sspai.com/post/121562",
+      "source": "少数派",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "少数派 App+1 栏目介绍 TypingVE，标题称可用 Vim 或 Emacs 的方式全局移动光标；原始摘要未提供。",
+      "analysis": [
+        "核心事实：少数派 App+1 栏目的标题介绍 TypingVE，并称其支持用 Vim 或 Emacs 的方式全局移动光标。",
+        "用户影响：对已熟悉 Vim/Emacs 键位的用户，可能减少在应用间切换时的操作不一致；具体体验待验证。",
+        "待验证事项：支持平台、系统权限要求、价格与配置方式，原始摘要未提供。",
+        "价值判断：这是面向特定键位习惯人群的效率工具，是否值得安装取决于兼容性与稳定性。"
+      ],
+      "verdict": "切中 Vim/Emacs 用户的跨应用操作习惯，但功能边界和实际体验需看原文。"
+    },
+    {
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你 JasonGO 昨天 10:39 Matrix精选",
+      "url": "https://sspai.com/post/120982",
+      "source": "少数派",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "少数派 App+1 栏目介绍 LightLog，标题称面向胶片摄影爱好者，把信息和日志放进手机；原始摘要未提供。",
+      "analysis": [
+        "核心事实：少数派 App+1 栏目标题介绍 LightLog，并称其把信息和日志放进手机，面向热爱胶片摄影的用户。",
+        "用户影响：可能为胶片拍摄记录与后期整理提供移动端载体，但记录字段、导出方式和协作能力未提供。",
+        "待验证事项：应用平台、收费模式、数据备份与是否支持胶片元数据，原始摘要未提供。",
+        "价值判断：属于垂直兴趣工具，价值高低取决于记录流程是否比纸笔或表格更省事。"
+      ],
+      "verdict": "面向胶片摄影的小众记录工具，定位清楚，但实用性和数据能力待原文确认。"
+    },
+    {
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 Matrix机器人 昨天 17:03",
+      "url": "https://sspai.com/post/121846",
+      "source": "少数派",
+      "published_at": "2026-12-30 15:45（时间近似）",
+      "summary": "少数派社区速递第172期，标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等话题；原始摘要未提供。",
+      "analysis": [
+        "核心事实：标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等内容，属于社区速递第172期。",
+        "内容边界：原始摘要未提供相机评测、Apple智能功能范围或AI账单的具体结论。",
+        "用户影响：可据此定位数码生活话题，但购买或使用判断仍需完整文章。",
+        "待验证事项：国行Apple智能的可用功能、上线时间及限制在标题中未说明。"
+      ],
+      "verdict": "速递适合当索引，具体体验与功能仍以原文为准。"
+    }
+  ],
+  "domains": [
+    {
+      "name": "AI",
+      "description": "ai / 人工智能 / 大模型",
+      "articles": [
+        {
+          "title": "How Self-Improving AI Bends the Cost-Quality Curve",
+          "url": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "TWIML 标题显示，本期探讨自我改进型 AI 如何改变成本与质量的曲线；原始摘要未提供，具体机制和证据无法确认。",
+          "analysis": [
+            "核心事实：TWIML 标题显示，本期主题为自我改进型 AI 如何“弯曲”成本-质量曲线。",
+            "技术亮点：标题指向自我改进与成本质量权衡，但原始摘要未提供算法、反馈回路、基准或成本数据。",
+            "待验证事项：所谓自我改进是训练阶段、推理阶段还是产品迭代，节目中的证据强度需查原文确认。",
+            "信号意义：成本与质量能否兼得是 AI 应用落地的关键问题，该标题显示行业在讨论这一权衡；具体结论待验证。"
+          ],
+          "verdict": "议题切中 AI 落地的成本质量矛盾，但标题不足以证明自我改进带来多少真实收益。"
+        },
+        {
+          "title": "The Hidden Attention Tax in AI Video Generation",
+          "url": "https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs",
+          "url": "https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "TWIML文章标题称OpenAI的Jalapeño押注灵活性以降低推理成本；原始摘要未提供。",
+          "analysis": [
+            "核心事实：标题称OpenAI的Jalapeño押注灵活性以降低推理成本，原始摘要未提供。",
+            "技术亮点：文章主题指向推理成本优化，但具体技术路线、模型或系统设计未提供。",
+            "待验证事项：Jalapeño是什么、灵活性如何实现、成本降幅多少均原始摘要未提供。",
+            "价值判断：若降本主张成立，可能影响AI推理部署成本；材料不足以验证效果。"
+          ],
+          "verdict": "推理降本是真问题，标题之外的技术细节仍需核实。"
+        },
+        {
+          "title": "Building AI That Can Reason Under Uncertainty",
+          "url": "https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Why AI Agents Put CPUs Back in the Conversation: Intel at AWS re:Invent 2026",
+          "url": "https://twimlai.com/articles/aws-reinvent-2026-intel-ai-agents-cpus",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "TWIML标题讨论AI智能体为何让CPU重回讨论焦点，并关联英特尔在AWS re:Invent 2026的分享；原始摘要未提供。",
+          "analysis": [
+            "核心事实：标题讨论AI智能体为何让CPU重回讨论焦点，并指向英特尔在AWS re:Invent 2026的分享；原始摘要未提供。",
+            "技术亮点：标题暗示AI Agent负载可能改变CPU角色，但架构、数据与案例未提供。",
+            "信号意义：若论点成立，AI基础设施评估不应只看GPU；这属于基于标题的分析判断。",
+            "待验证事项：具体应用场景、性能对比及英特尔方案细节原始摘要未提供。"
+          ],
+          "verdict": "CPU回归AI讨论值得关注，但需文章证据支撑。"
+        },
+        {
+          "title": "AI's Production Era Is An Infrastructure Story",
+          "url": "https://twimlai.com/articles/hpe-discover-2026-ai-production-era-infrastructure-story",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Why AI Agent Benchmarks Are Harder Than They Look",
+          "url": "https://twimlai.com/articles/rubik-pi-3-agent-benchmarking-problem",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "TWIML文章标题指出AI智能体基准测试比表面更难；原始摘要未提供具体原因、数据或结论。",
+          "analysis": [
+            "核心事实：标题指出AI智能体基准测试比表面更难，原始摘要未提供具体原因或数据。",
+            "疑问解答：标题未说明难点来自任务设计、评测方法还是结果解释。",
+            "待验证事项：涉及的基准名称、测试对象、失败案例及结论均需原文核实。",
+            "价值判断：提醒关注Agent评测可信度有信号意义，但不能据此断言现有基准失效。"
+          ],
+          "verdict": "评测方法学值得追问，标题不足以支持具体结论。"
+        },
+        {
+          "title": "E384 · 46:19 Building Safer AI Agents: Zero Trust & Risk Management",
+          "url": "https://practicalai.show/384",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "Practical AI 播客单集标题显示，本期讨论如何构建更安全的 AI 智能体，涉及零信任与风险管理；原始摘要未提供。",
+          "analysis": [
+            "核心事实：标题显示这是 Practical AI 的一期播客，主题为构建更安全的 AI 智能体，并提到零信任与风险管理。",
+            "技术亮点：标题给出“零信任”和“风险管理”两个方向，但原始摘要未提供具体架构、工具或实施方法。",
+            "待验证事项：节目中的嘉宾背景、案例、效果数据与适用边界均需查原始音频或文字稿确认。",
+            "信号意义：智能体安全治理进入工程讨论视野，属于分析判断，不能由标题推断行业成熟度。"
+          ],
+          "verdict": "标题切中智能体安全治理痛点，但细节全在音频里，不能据标题推断方案成效。"
+        },
+        {
+          "title": "E383 · 54:51 AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+          "url": "https://practicalai.show/383",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Building Human-Centered AI",
+          "url": "https://practicalai.show/381",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Implementing Federated Learning to enhance Agentic AI",
+          "url": "https://practicalai.show/380",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "Practical AI 标题显示，本期讨论用联邦学习增强智能体 AI；原始摘要未提供，具体实现方式与效果无法确认。",
+          "analysis": [
+            "核心事实：标题显示该播客单集主题为“实施联邦学习以增强智能体 AI”。",
+            "技术亮点：标题把联邦学习与智能体 AI 结合，但原始摘要未提供模型、数据分布、隐私机制或实验设置。",
+            "待验证事项：是否涉及真实部署、性能提升幅度及合规收益，原始摘要均未提供。",
+            "价值判断：若落地，可能回应数据隔离与协作训练需求；这是基于标题的分析，并非节目结论。"
+          ],
+          "verdict": "方向值得关注，但标题之外缺证据，联邦学习能否增强智能体仍待原文验证。"
+        },
+        {
+          "title": "Education is Failing our Students",
+          "url": "https://practicalai.show/posts/education-is-failing-our-students",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        }
+      ]
+    },
+    {
+      "name": "芯片与硬件",
+      "description": "芯片 / 半导体 / gpu",
+      "articles": [
+        {
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 少数派编辑部 07:54 派早报",
+          "url": "https://sspai.com/post/121914",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "少数派早报提及摩尔线程发布MTT S180显卡等多款新品，并收录“2027年两新政策公布”等条目；原始摘要未提供。",
+          "analysis": [
+            "核心事实：标题显示摩尔线程发布MTT S180显卡等多款新品，并提及“2027年两新政策公布”；具体内容原始摘要未提供。",
+            "技术亮点：标题未给出MTT S180的架构、显存、功耗或性能参数，无法提炼技术细节。",
+            "待验证事项：新品规格、价格、上市时间及“两新政策”的具体所指均需原始材料核实。",
+            "信号意义：若标题所述新品发布属实，显示国产GPU产品线继续扩展；市场影响仅凭标题无法判断。"
+          ],
+          "verdict": "发布信息可作线索，规格与政策细节仍待原文确认。"
+        }
+      ]
+    },
+    {
+      "name": "机器人与具身",
+      "description": "机器人 / 具身 / 自动驾驶",
+      "articles": []
+    },
+    {
+      "name": "科技商业与创投",
+      "description": "融资 / 估值 / ipo",
+      "articles": [
+        {
+          "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅 少数派播客 13:51",
+          "url": "https://sspai.com/post/121876",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖 分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 少数派编辑部 15:00",
+          "url": "https://sspai.com/post/121770",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学 少数派编辑部 昨天 14:23 视频",
+          "url": "https://sspai.com/post/121807",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "你的 2026 年度照片？ 一派讨论 点击了解详情",
+          "url": "https://sspai.com/bullet/1798509574",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 少数派编辑部 昨天 08:26 派早报",
+          "url": "https://sspai.com/post/121835",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "派评 | 近期值得关注的 App 少数派编辑部 前天 18:03",
+          "url": "https://sspai.com/post/121804",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "教育的新目标，绝不是换套题来做 朱近野 前天 14:14 Matrix精选",
+          "url": "https://sspai.com/post/121710",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Google's Been Cooking: A Busy Fall for Gemini and Google Cloud",
+          "url": "https://twimlai.com/articles/googles-been-cooking-busy-fall-gemini-cloud",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Work With Us",
+          "url": "https://twimlai.com/workwithus",
+          "source": "TWIML",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Contact Page",
+          "url": "https://lexfridman.com/contact",
+          "source": "Lex Fridman",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Show notes · Transcript",
+          "url": "https://practicalai.show/385",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "E382 · 56:26 Humans in a Post-Human World",
+          "url": "https://practicalai.show/382",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "All 385 episodes",
+          "url": "https://practicalai.show/episodes",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Chris's profile",
+          "url": "https://practicalai.show/hosts/chris-benson",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Daniel's profile",
+          "url": "https://practicalai.show/hosts/daniel-whitenack",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Suggest a guest",
+          "url": "https://practicalai.show/guests/suggest",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Guest instructions",
+          "url": "https://practicalai.show/guests/instructions",
+          "source": "Practical AI",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        },
+        {
+          "title": "Submit Guest Ideas",
+          "url": "https://ai-podcast.nvidia.com",
+          "source": "NVIDIA AI Podcast",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "原文未提供摘要，请点击链接查看详情。",
+          "analysis": [
+            "内容摘要：原文未提供摘要，请点击链接查看详情。",
+            "信息核验：以上内容来自原始页面的标题与摘要，重要结论请以原文为准。"
+          ],
+          "verdict": "阅读建议：点击原文查看完整上下文。"
+        }
+      ]
+    },
+    {
+      "name": "效率与数码生活",
+      "description": "iphone / ipad / mac",
+      "articles": [
+        {
+          "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标 少数派00382289 10:13 Matrix精选",
+          "url": "https://sspai.com/post/121562",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "少数派 App+1 栏目介绍 TypingVE，标题称可用 Vim 或 Emacs 的方式全局移动光标；原始摘要未提供。",
+          "analysis": [
+            "核心事实：少数派 App+1 栏目的标题介绍 TypingVE，并称其支持用 Vim 或 Emacs 的方式全局移动光标。",
+            "用户影响：对已熟悉 Vim/Emacs 键位的用户，可能减少在应用间切换时的操作不一致；具体体验待验证。",
+            "待验证事项：支持平台、系统权限要求、价格与配置方式，原始摘要未提供。",
+            "价值判断：这是面向特定键位习惯人群的效率工具，是否值得安装取决于兼容性与稳定性。"
+          ],
+          "verdict": "切中 Vim/Emacs 用户的跨应用操作习惯，但功能边界和实际体验需看原文。"
+        },
+        {
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 Matrix机器人 昨天 17:03",
+          "url": "https://sspai.com/post/121846",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "少数派社区速递第172期，标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等话题；原始摘要未提供。",
+          "analysis": [
+            "核心事实：标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等内容，属于社区速递第172期。",
+            "内容边界：原始摘要未提供相机评测、Apple智能功能范围或AI账单的具体结论。",
+            "用户影响：可据此定位数码生活话题，但购买或使用判断仍需完整文章。",
+            "待验证事项：国行Apple智能的可用功能、上线时间及限制在标题中未说明。"
+          ],
+          "verdict": "速递适合当索引，具体体验与功能仍以原文为准。"
+        },
+        {
+          "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你 JasonGO 昨天 10:39 Matrix精选",
+          "url": "https://sspai.com/post/120982",
+          "source": "少数派",
+          "published_at": "2026-12-30 15:45（时间近似）",
+          "summary": "少数派 App+1 栏目介绍 LightLog，标题称面向胶片摄影爱好者，把信息和日志放进手机；原始摘要未提供。",
+          "analysis": [
+            "核心事实：少数派 App+1 栏目标题介绍 LightLog，并称其把信息和日志放进手机，面向热爱胶片摄影的用户。",
+            "用户影响：可能为胶片拍摄记录与后期整理提供移动端载体，但记录字段、导出方式和协作能力未提供。",
+            "待验证事项：应用平台、收费模式、数据备份与是否支持胶片元数据，原始摘要未提供。",
+            "价值判断：属于垂直兴趣工具，价值高低取决于记录流程是否比纸笔或表格更省事。"
+          ],
+          "verdict": "面向胶片摄影的小众记录工具，定位清楚，但实用性和数据能力待原文确认。"
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "source": "新智元",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "机器之心",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "极客公园",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.geekpark.net/"
+    },
+    {
+      "source": "钛媒体",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "智东西",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "雷峰网",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.leiphone.com/"
+    },
+    {
+      "source": "36氪",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "虎嗅",
+      "reason": "ConnectionError: HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out."
+    },
+    {
+      "source": "少数派",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "TWIML",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "Lex Fridman",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "Practical AI",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "AI in Business",
+      "reason": "RuntimeError: 站点重定向到了非预期域名 rss.libsyn.com"
+    },
+    {
+      "source": "AI Today",
+      "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.pmi.org/ai-today-podcast"
+    },
+    {
+      "source": "Data Skeptic",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "NVIDIA AI Podcast",
+      "reason": "未发现 RSS，按首页排序近似选取"
+    },
+    {
+      "source": "DeepSeek AI 分析",
+      "reason": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)；已回退到规则摘要"
+    }
+  ]
+}

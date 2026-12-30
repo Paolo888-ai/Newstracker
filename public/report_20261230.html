@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>科技 / AI 资讯日报 · 2026-12-30</title>
+  <style>
+    :root{--bg:#0b0f14;--surface:#141a22;--surface2:#1a222d;--border:#293342;--text:#e9eef5;--muted:#94a0af;--accent:#f28b45;--accent2:#ffad6b;--link:#65a9ff;--green:#78dba9;--red:#ff7474;--shadow:0 18px 55px rgba(0,0,0,.28);--radius:14px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% -10%,#18212d 0,var(--bg) 38%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+    .container{width:min(1080px,calc(100% - 32px));margin:auto;padding:28px 0 64px}.report-header{position:relative;overflow:hidden;padding:30px;border:1px solid var(--border);border-radius:var(--radius);background:linear-gradient(135deg,#1b2430,#121820);box-shadow:var(--shadow)}
+    .report-header:after{content:"";position:absolute;width:240px;height:240px;right:-100px;top:-130px;border-radius:50%;background:var(--accent);filter:blur(90px);opacity:.16}.eyebrow{color:var(--accent2);font-size:12px;letter-spacing:.14em;text-transform:uppercase}.report-header h1{font-size:clamp(24px,5vw,34px);line-height:1.25;margin:6px 0}.date-badge{display:inline-block;margin-left:8px;padding:4px 10px;border-radius:7px;background:var(--accent);color:#17100c;font-size:13px;vertical-align:middle}.subtitle{color:var(--muted);font-size:14px}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.stat-card{padding:13px 16px;border:1px solid var(--border);border-radius:10px;background:rgba(28,36,47,.8)}.stat-card span{display:block;color:var(--muted);font-size:11px;letter-spacing:.06em}.stat-card strong{display:block;margin-top:2px;color:var(--accent2);font-size:23px}
+    .section{margin-top:34px}.section-title{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:21px}.section-title:before{content:"";width:5px;height:22px;border-radius:9px;background:var(--accent)}.hint{margin:-8px 0 16px;color:var(--muted);font-size:12px}
+    .lesson-card{position:relative;overflow:hidden;padding:23px 25px;border:1px solid #3d4e43;border-radius:var(--radius);background:linear-gradient(145deg,#17231f,#151b22 68%);box-shadow:var(--shadow)}.lesson-card:after{content:"¥";position:absolute;right:18px;top:-26px;color:var(--green);font-size:118px;font-weight:800;opacity:.045}.lesson-topline{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.lesson-category{padding:3px 10px;border-radius:999px;background:rgba(120,219,169,.12);color:var(--green);font-weight:700}.lesson-card h3{position:relative;margin:13px 0 6px;font-size:21px}.lesson-summary{position:relative;margin:0 0 17px;color:#b8c5bf}.lesson-content{position:relative;padding-top:15px;border-top:1px solid #314039}.lesson-content>p{margin:0 0 10px;color:#d5ddd9}.lesson-label{color:var(--green);font-weight:750}.lesson-box,.lesson-question{margin-top:14px;padding:13px 15px;border-radius:9px;background:rgba(255,255,255,.035);border-left:3px solid var(--accent)}.lesson-question{border-left-color:var(--link)}.lesson-box strong{color:var(--accent2)}.lesson-question>strong{color:var(--link)}.lesson-box p,.lesson-question>p{margin:4px 0 0;color:#cbd4df}.lesson-answer{margin-top:12px;padding-top:10px;border-top:1px dashed #3a4b5d}.lesson-answer summary{width:max-content;color:var(--green);font-size:13px;font-weight:700;cursor:pointer;user-select:none}.lesson-answer p{margin:9px 0 0;color:#d7e2dd}.lesson-disclaimer{margin:15px 0 0;color:#77838f;font-size:11px}
+    .card{margin:0 0 12px;padding:16px 18px;border:1px solid var(--border);border-radius:11px;background:var(--surface2);cursor:pointer;transition:.2s ease}.card:hover,.card:focus-visible{border-color:#445267;background:#202a36;transform:translateY(-1px);outline:none}.card-title{margin:0 0 7px;font-size:15px;line-height:1.55}.card-summary{margin:0 0 10px;color:var(--muted);font-size:13px}.card-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:var(--muted);font-size:12px}.source,.count{padding:2px 9px;border-radius:999px;background:#252e3a;color:#d9e0e8}.link-btn{margin-left:auto;padding:5px 11px;border-radius:6px;background:var(--link);color:#08111d;font-weight:700;text-decoration:none}.card-body{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s ease,opacity .25s ease}.card-body>div{overflow:hidden}.card.expanded .card-body{grid-template-rows:1fr;opacity:1}.deep-analysis{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);color:#cbd4df;font-size:14px}.deep-analysis p{margin:0 0 9px}.analysis-label{color:var(--green);font-weight:750}.deep-analysis .verdict{color:var(--accent2);font-weight:700}.deep-analysis .verdict:before{content:"一句话点评："}
+    .domain-section{margin-bottom:14px;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface)}.domain-header{width:100%;display:flex;align-items:center;justify-content:space-between;padding:17px 19px;border:0;background:var(--surface2);color:var(--text);cursor:pointer;text-align:left}.domain-title{font-size:16px;font-weight:700}.domain-title small{display:block;color:var(--muted);font-size:11px;font-weight:400}.domain-actions{display:flex;align-items:center;gap:11px}.arrow{color:var(--muted);transition:transform .25s}.domain-body{display:none;padding:14px 16px 3px}.domain-section.open .domain-body{display:block}.domain-section.open .arrow{transform:rotate(180deg)}
+    .failures{padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}.failures h2{margin:0;color:var(--red);font-size:16px}.failures ul{margin:10px 0 0;padding:0;list-style:none}.failures li{padding:8px 0;border-bottom:1px solid var(--border);color:var(--muted);font-size:13px}.failures li:last-child{border:0}.failures strong{margin-right:8px;color:var(--text)}footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:12px;text-align:center}
+    @media(max-width:680px){.container{width:min(100% - 20px,1080px);padding-top:10px}.report-header{padding:22px 18px}.stats-grid{grid-template-columns:repeat(2,1fr)}.date-badge{display:table;margin:8px 0 0}.card{padding:14px}.link-btn{margin-left:0}.domain-header{padding:15px}.domain-title small{max-width:220px}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="report-header">
+      <div class="eyebrow">Daily Intelligence Briefing</div>
+      <h1>科技 / AI 资讯日报 <span class="date-badge">2026-12-30</span></h1>
+      <div class="subtitle">过去 24 小时 · 自动去重 · 按重要度筛选</div>
+      <div class="stats-grid">
+        <div class="stat-card"><span>收录文章</span><strong>34</strong></div>
+        <div class="stat-card"><span>领域分组</span><strong>5</strong></div>
+        <div class="stat-card"><span>信源扫描</span><strong>18</strong></div>
+        <div class="stat-card"><span>异常源</span><strong>17</strong></div>
+      </div>
+    </header>
+    <section class="section"><h2 class="section-title">每日商业课</h2><p class="hint">每天理解一个概念，逐步建立商业、财务与公司治理知识框架</p>
+    <article class="lesson-card">
+      <div class="lesson-topline"><span class="lesson-category">财务基础</span><span>约 5 分钟</span></div>
+      <h3>收入、利润与现金流：三个口袋不是一回事</h3>
+      <p class="lesson-summary">讲清收入、利润、现金流三个口径，用咖啡店案例说明账面盈利与现金短缺的差异。</p>
+      <div class="lesson-content"><p><span class="lesson-label">核心概念：</span>收入按权责发生制在交付商品或履约时确认，不等于收到钱；利润=收入-成本费用，折旧等非现金费用也会影响利润；现金流是现金实际流入和流出。三者口径不同。</p><p><span class="lesson-label">为什么重要：</span>利润表看经营成果，现金流量表看生存能力。有利润无现金，可能因应收账款、存货或扩张；有现金无利润，可能因预收款或借款。短期偿债和发工资靠现金。</p><p><span class="lesson-label">利益关系：</span>股东分享利润但承担经营风险；员工和房东需要现金工资租金；供应商有收款权利；客户预付款后小林有履约责任；银行更看现金流偿债能力。</p><p><span class="lesson-label">常见误区：</span>收入增长不等于赚钱；利润不等于现金；预收款不是当期收入而是负债；折旧不是现金支出；赊销有坏账风险。</p><div class="lesson-box"><strong>举个例子</strong><p>小林开咖啡店。1月给A公司送100杯咖啡，每杯20元，确认收入2000元；原料成本600元（300元已付、300元赊购未付）、人工400元、房租500元、折旧100元，利润=2000-600-400-500-100=400元。月底A公司付1200元，欠800元；现金=收1200-人工400-房租500-原料300=0元。A公司欠款有付款责任，小林有收款权利并承担坏账风险；小林欠供应商300元，供应商有收款权利。</p></div><div class="lesson-question"><strong>想一想</strong><p>沿用案例：若2月小林收回A公司欠款800元，支付供应商300元，没有其他交易，2月利润和经营现金流各是多少？为什么？</p><details class="lesson-answer"><summary>查看参考解答</summary><p>①1月已确认收入2000元，2月收回欠款只是收回应收账款，不新增收入。②2月支付欠供应商款只是清偿应付账款，不新增成本费用。③因此2月利润=0元；经营现金流=现金流入800-现金流出300=+500元。④这说明利润按权责发生制、现金流按收付实现制，同一笔业务跨月影响不同。</p></details></div></div>
+      <p class="lesson-disclaimer">本课为一般性财务通识，不构成投资、法律或会计意见；各地会计准则、税法及监管规则可能不同，具体请咨询持证专业人士。</p>
+    </article></section>
+    <section class="section"><h2 class="section-title">今日要点</h2><p class="hint">点击卡片展开深度解析</p>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">How Self-Improving AI Bends the Cost-Quality Curve</h3>
+      <p class="card-summary">TWIML 标题显示，本期探讨自我改进型 AI 如何改变成本与质量的曲线；原始摘要未提供，具体机制和证据无法确认。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>TWIML 标题显示，本期主题为自我改进型 AI 如何“弯曲”成本-质量曲线。</p><p><span class="analysis-label">技术亮点：</span>标题指向自我改进与成本质量权衡，但原始摘要未提供算法、反馈回路、基准或成本数据。</p><p><span class="analysis-label">待验证事项：</span>所谓自我改进是训练阶段、推理阶段还是产品迭代，节目中的证据强度需查原文确认。</p><p><span class="analysis-label">信号意义：</span>成本与质量能否兼得是 AI 应用落地的关键问题，该标题显示行业在讨论这一权衡；具体结论待验证。</p><p class="verdict">议题切中 AI 落地的成本质量矛盾，但标题不足以证明自我改进带来多少真实收益。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">E384 · 46:19 Building Safer AI Agents: Zero Trust &amp; Risk Management</h3>
+      <p class="card-summary">Practical AI 播客单集标题显示，本期讨论如何构建更安全的 AI 智能体，涉及零信任与风险管理；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/384" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题显示这是 Practical AI 的一期播客，主题为构建更安全的 AI 智能体，并提到零信任与风险管理。</p><p><span class="analysis-label">技术亮点：</span>标题给出“零信任”和“风险管理”两个方向，但原始摘要未提供具体架构、工具或实施方法。</p><p><span class="analysis-label">待验证事项：</span>节目中的嘉宾背景、案例、效果数据与适用边界均需查原始音频或文字稿确认。</p><p><span class="analysis-label">信号意义：</span>智能体安全治理进入工程讨论视野，属于分析判断，不能由标题推断行业成熟度。</p><p class="verdict">标题切中智能体安全治理痛点，但细节全在音频里，不能据标题推断方案成效。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 少数派编辑部 07:54 派早报</h3>
+      <p class="card-summary">少数派早报提及摩尔线程发布MTT S180显卡等多款新品，并收录“2027年两新政策公布”等条目；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121914" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题显示摩尔线程发布MTT S180显卡等多款新品，并提及“2027年两新政策公布”；具体内容原始摘要未提供。</p><p><span class="analysis-label">技术亮点：</span>标题未给出MTT S180的架构、显存、功耗或性能参数，无法提炼技术细节。</p><p><span class="analysis-label">待验证事项：</span>新品规格、价格、上市时间及“两新政策”的具体所指均需原始材料核实。</p><p><span class="analysis-label">信号意义：</span>若标题所述新品发布属实，显示国产GPU产品线继续扩展；市场影响仅凭标题无法判断。</p><p class="verdict">发布信息可作线索，规格与政策细节仍待原文确认。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs</h3>
+      <p class="card-summary">TWIML文章标题称OpenAI的Jalapeño押注灵活性以降低推理成本；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题称OpenAI的Jalapeño押注灵活性以降低推理成本，原始摘要未提供。</p><p><span class="analysis-label">技术亮点：</span>文章主题指向推理成本优化，但具体技术路线、模型或系统设计未提供。</p><p><span class="analysis-label">待验证事项：</span>Jalapeño是什么、灵活性如何实现、成本降幅多少均原始摘要未提供。</p><p><span class="analysis-label">价值判断：</span>若降本主张成立，可能影响AI推理部署成本；材料不足以验证效果。</p><p class="verdict">推理降本是真问题，标题之外的技术细节仍需核实。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Why AI Agents Put CPUs Back in the Conversation: Intel at AWS re:Invent 2026</h3>
+      <p class="card-summary">TWIML标题讨论AI智能体为何让CPU重回讨论焦点，并关联英特尔在AWS re:Invent 2026的分享；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/articles/aws-reinvent-2026-intel-ai-agents-cpus" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题讨论AI智能体为何让CPU重回讨论焦点，并指向英特尔在AWS re:Invent 2026的分享；原始摘要未提供。</p><p><span class="analysis-label">技术亮点：</span>标题暗示AI Agent负载可能改变CPU角色，但架构、数据与案例未提供。</p><p><span class="analysis-label">信号意义：</span>若论点成立，AI基础设施评估不应只看GPU；这属于基于标题的分析判断。</p><p><span class="analysis-label">待验证事项：</span>具体应用场景、性能对比及英特尔方案细节原始摘要未提供。</p><p class="verdict">CPU回归AI讨论值得关注，但需文章证据支撑。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Implementing Federated Learning to enhance Agentic AI</h3>
+      <p class="card-summary">Practical AI 标题显示，本期讨论用联邦学习增强智能体 AI；原始摘要未提供，具体实现方式与效果无法确认。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/380" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题显示该播客单集主题为“实施联邦学习以增强智能体 AI”。</p><p><span class="analysis-label">技术亮点：</span>标题把联邦学习与智能体 AI 结合，但原始摘要未提供模型、数据分布、隐私机制或实验设置。</p><p><span class="analysis-label">待验证事项：</span>是否涉及真实部署、性能提升幅度及合规收益，原始摘要均未提供。</p><p><span class="analysis-label">价值判断：</span>若落地，可能回应数据隔离与协作训练需求；这是基于标题的分析，并非节目结论。</p><p class="verdict">方向值得关注，但标题之外缺证据，联邦学习能否增强智能体仍待原文验证。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Why AI Agent Benchmarks Are Harder Than They Look</h3>
+      <p class="card-summary">TWIML文章标题指出AI智能体基准测试比表面更难；原始摘要未提供具体原因、数据或结论。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/articles/rubik-pi-3-agent-benchmarking-problem" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题指出AI智能体基准测试比表面更难，原始摘要未提供具体原因或数据。</p><p><span class="analysis-label">疑问解答：</span>标题未说明难点来自任务设计、评测方法还是结果解释。</p><p><span class="analysis-label">待验证事项：</span>涉及的基准名称、测试对象、失败案例及结论均需原文核实。</p><p><span class="analysis-label">价值判断：</span>提醒关注Agent评测可信度有信号意义，但不能据此断言现有基准失效。</p><p class="verdict">评测方法学值得追问，标题不足以支持具体结论。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标 少数派00382289 10:13 Matrix精选</h3>
+      <p class="card-summary">少数派 App+1 栏目介绍 TypingVE，标题称可用 Vim 或 Emacs 的方式全局移动光标；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121562" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>少数派 App+1 栏目的标题介绍 TypingVE，并称其支持用 Vim 或 Emacs 的方式全局移动光标。</p><p><span class="analysis-label">用户影响：</span>对已熟悉 Vim/Emacs 键位的用户，可能减少在应用间切换时的操作不一致；具体体验待验证。</p><p><span class="analysis-label">待验证事项：</span>支持平台、系统权限要求、价格与配置方式，原始摘要未提供。</p><p><span class="analysis-label">价值判断：</span>这是面向特定键位习惯人群的效率工具，是否值得安装取决于兼容性与稳定性。</p><p class="verdict">切中 Vim/Emacs 用户的跨应用操作习惯，但功能边界和实际体验需看原文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你 JasonGO 昨天 10:39 Matrix精选</h3>
+      <p class="card-summary">少数派 App+1 栏目介绍 LightLog，标题称面向胶片摄影爱好者，把信息和日志放进手机；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/120982" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>少数派 App+1 栏目标题介绍 LightLog，并称其把信息和日志放进手机，面向热爱胶片摄影的用户。</p><p><span class="analysis-label">用户影响：</span>可能为胶片拍摄记录与后期整理提供移动端载体，但记录字段、导出方式和协作能力未提供。</p><p><span class="analysis-label">待验证事项：</span>应用平台、收费模式、数据备份与是否支持胶片元数据，原始摘要未提供。</p><p><span class="analysis-label">价值判断：</span>属于垂直兴趣工具，价值高低取决于记录流程是否比纸笔或表格更省事。</p><p class="verdict">面向胶片摄影的小众记录工具，定位清楚，但实用性和数据能力待原文确认。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 Matrix机器人 昨天 17:03</h3>
+      <p class="card-summary">少数派社区速递第172期，标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等话题；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121846" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等内容，属于社区速递第172期。</p><p><span class="analysis-label">内容边界：</span>原始摘要未提供相机评测、Apple智能功能范围或AI账单的具体结论。</p><p><span class="analysis-label">用户影响：</span>可据此定位数码生活话题，但购买或使用判断仍需完整文章。</p><p><span class="analysis-label">待验证事项：</span>国行Apple智能的可用功能、上线时间及限制在标题中未说明。</p><p class="verdict">速递适合当索引，具体体验与功能仍以原文为准。</p></div></div>
+    </article></section>
+    <section class="section"><h2 class="section-title">主题分组</h2>
+    <section class="domain-section open" data-domain>
+      <button class="domain-header" type="button" data-domain-toggle aria-expanded="true">
+        <span class="domain-title">AI<small>ai / 人工智能 / 大模型</small></span>
+        <span class="domain-actions"><span class="count">12 篇</span><span class="arrow">▼</span></span>
+      </button>
+      <div class="domain-body">
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">How Self-Improving AI Bends the Cost-Quality Curve</h3>
+      <p class="card-summary">TWIML 标题显示，本期探讨自我改进型 AI 如何改变成本与质量的曲线；原始摘要未提供，具体机制和证据无法确认。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>TWIML 标题显示，本期主题为自我改进型 AI 如何“弯曲”成本-质量曲线。</p><p><span class="analysis-label">技术亮点：</span>标题指向自我改进与成本质量权衡，但原始摘要未提供算法、反馈回路、基准或成本数据。</p><p><span class="analysis-label">待验证事项：</span>所谓自我改进是训练阶段、推理阶段还是产品迭代，节目中的证据强度需查原文确认。</p><p><span class="analysis-label">信号意义：</span>成本与质量能否兼得是 AI 应用落地的关键问题，该标题显示行业在讨论这一权衡；具体结论待验证。</p><p class="verdict">议题切中 AI 落地的成本质量矛盾，但标题不足以证明自我改进带来多少真实收益。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">The Hidden Attention Tax in AI Video Generation</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/podcast/twimlai/hidden-attention-tax-ai-video-generation" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs</h3>
+      <p class="card-summary">TWIML文章标题称OpenAI的Jalapeño押注灵活性以降低推理成本；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/podcast/twimlai/openais-jalapeo-bets-flexibility-cut-inference-costs" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题称OpenAI的Jalapeño押注灵活性以降低推理成本，原始摘要未提供。</p><p><span class="analysis-label">技术亮点：</span>文章主题指向推理成本优化，但具体技术路线、模型或系统设计未提供。</p><p><span class="analysis-label">待验证事项：</span>Jalapeño是什么、灵活性如何实现、成本降幅多少均原始摘要未提供。</p><p><span class="analysis-label">价值判断：</span>若降本主张成立，可能影响AI推理部署成本；材料不足以验证效果。</p><p class="verdict">推理降本是真问题，标题之外的技术细节仍需核实。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Building AI That Can Reason Under Uncertainty</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/podcast/twimlai/building-ai-that-can-reason-under-uncertainty" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Why AI Agents Put CPUs Back in the Conversation: Intel at AWS re:Invent 2026</h3>
+      <p class="card-summary">TWIML标题讨论AI智能体为何让CPU重回讨论焦点，并关联英特尔在AWS re:Invent 2026的分享；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/articles/aws-reinvent-2026-intel-ai-agents-cpus" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题讨论AI智能体为何让CPU重回讨论焦点，并指向英特尔在AWS re:Invent 2026的分享；原始摘要未提供。</p><p><span class="analysis-label">技术亮点：</span>标题暗示AI Agent负载可能改变CPU角色，但架构、数据与案例未提供。</p><p><span class="analysis-label">信号意义：</span>若论点成立，AI基础设施评估不应只看GPU；这属于基于标题的分析判断。</p><p><span class="analysis-label">待验证事项：</span>具体应用场景、性能对比及英特尔方案细节原始摘要未提供。</p><p class="verdict">CPU回归AI讨论值得关注，但需文章证据支撑。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">AI&#x27;s Production Era Is An Infrastructure Story</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/articles/hpe-discover-2026-ai-production-era-infrastructure-story" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Why AI Agent Benchmarks Are Harder Than They Look</h3>
+      <p class="card-summary">TWIML文章标题指出AI智能体基准测试比表面更难；原始摘要未提供具体原因、数据或结论。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/articles/rubik-pi-3-agent-benchmarking-problem" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题指出AI智能体基准测试比表面更难，原始摘要未提供具体原因或数据。</p><p><span class="analysis-label">疑问解答：</span>标题未说明难点来自任务设计、评测方法还是结果解释。</p><p><span class="analysis-label">待验证事项：</span>涉及的基准名称、测试对象、失败案例及结论均需原文核实。</p><p><span class="analysis-label">价值判断：</span>提醒关注Agent评测可信度有信号意义，但不能据此断言现有基准失效。</p><p class="verdict">评测方法学值得追问，标题不足以支持具体结论。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">E384 · 46:19 Building Safer AI Agents: Zero Trust &amp; Risk Management</h3>
+      <p class="card-summary">Practical AI 播客单集标题显示，本期讨论如何构建更安全的 AI 智能体，涉及零信任与风险管理；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/384" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题显示这是 Practical AI 的一期播客，主题为构建更安全的 AI 智能体，并提到零信任与风险管理。</p><p><span class="analysis-label">技术亮点：</span>标题给出“零信任”和“风险管理”两个方向，但原始摘要未提供具体架构、工具或实施方法。</p><p><span class="analysis-label">待验证事项：</span>节目中的嘉宾背景、案例、效果数据与适用边界均需查原始音频或文字稿确认。</p><p><span class="analysis-label">信号意义：</span>智能体安全治理进入工程讨论视野，属于分析判断，不能由标题推断行业成熟度。</p><p class="verdict">标题切中智能体安全治理痛点，但细节全在音频里，不能据标题推断方案成效。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">E383 · 54:51 AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/383" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Building Human-Centered AI</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/381" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Implementing Federated Learning to enhance Agentic AI</h3>
+      <p class="card-summary">Practical AI 标题显示，本期讨论用联邦学习增强智能体 AI；原始摘要未提供，具体实现方式与效果无法确认。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/380" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题显示该播客单集主题为“实施联邦学习以增强智能体 AI”。</p><p><span class="analysis-label">技术亮点：</span>标题把联邦学习与智能体 AI 结合，但原始摘要未提供模型、数据分布、隐私机制或实验设置。</p><p><span class="analysis-label">待验证事项：</span>是否涉及真实部署、性能提升幅度及合规收益，原始摘要均未提供。</p><p><span class="analysis-label">价值判断：</span>若落地，可能回应数据隔离与协作训练需求；这是基于标题的分析，并非节目结论。</p><p class="verdict">方向值得关注，但标题之外缺证据，联邦学习能否增强智能体仍待原文验证。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Education is Failing our Students</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/posts/education-is-failing-our-students" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article></div>
+    </section>
+    <section class="domain-section" data-domain>
+      <button class="domain-header" type="button" data-domain-toggle aria-expanded="false">
+        <span class="domain-title">芯片与硬件<small>芯片 / 半导体 / gpu</small></span>
+        <span class="domain-actions"><span class="count">1 篇</span><span class="arrow">▼</span></span>
+      </button>
+      <div class="domain-body">
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等 少数派编辑部 07:54 派早报</h3>
+      <p class="card-summary">少数派早报提及摩尔线程发布MTT S180显卡等多款新品，并收录“2027年两新政策公布”等条目；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121914" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题显示摩尔线程发布MTT S180显卡等多款新品，并提及“2027年两新政策公布”；具体内容原始摘要未提供。</p><p><span class="analysis-label">技术亮点：</span>标题未给出MTT S180的架构、显存、功耗或性能参数，无法提炼技术细节。</p><p><span class="analysis-label">待验证事项：</span>新品规格、价格、上市时间及“两新政策”的具体所指均需原始材料核实。</p><p><span class="analysis-label">信号意义：</span>若标题所述新品发布属实，显示国产GPU产品线继续扩展；市场影响仅凭标题无法判断。</p><p class="verdict">发布信息可作线索，规格与政策细节仍待原文确认。</p></div></div>
+    </article></div>
+    </section>
+    <section class="domain-section" data-domain>
+      <button class="domain-header" type="button" data-domain-toggle aria-expanded="false">
+        <span class="domain-title">机器人与具身<small>机器人 / 具身 / 自动驾驶</small></span>
+        <span class="domain-actions"><span class="count">0 篇</span><span class="arrow">▼</span></span>
+      </button>
+      <div class="domain-body"></div>
+    </section>
+    <section class="domain-section" data-domain>
+      <button class="domain-header" type="button" data-domain-toggle aria-expanded="false">
+        <span class="domain-title">科技商业与创投<small>融资 / 估值 / ipo</small></span>
+        <span class="domain-actions"><span class="count">18 篇</span><span class="arrow">▼</span></span>
+      </button>
+      <div class="domain-body">
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">《明日公园·少数派播客》特辑已经上线，欢迎订阅 少数派播客 13:51</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121876" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">看什么·特别篇 | 为你的 2026 年度最佳颁个奖 分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。 少数派编辑部 15:00</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121770" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">对话 INFTYLAB：一个「设计师团队」的产品哲学 少数派编辑部 昨天 14:23 视频</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121807" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">你的 2026 年度照片？ 一派讨论 点击了解详情</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/bullet/1798509574" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 少数派编辑部 昨天 08:26 派早报</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121835" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">派评 | 近期值得关注的 App 少数派编辑部 前天 18:03</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121804" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">教育的新目标，绝不是换套题来做 朱近野 前天 14:14 Matrix精选</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121710" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Google&#x27;s Been Cooking: A Busy Fall for Gemini and Google Cloud</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/articles/googles-been-cooking-busy-fall-gemini-cloud" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Work With Us</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">TWIML</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://twimlai.com/workwithus" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Contact Page</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Lex Fridman</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://lexfridman.com/contact" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Show notes · Transcript</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/385" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">E382 · 56:26 Humans in a Post-Human World</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/382" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">All 385 episodes</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/episodes" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Chris&#x27;s profile</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/hosts/chris-benson" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Daniel&#x27;s profile</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/hosts/daniel-whitenack" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Suggest a guest</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/guests/suggest" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Guest instructions</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">Practical AI</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://practicalai.show/guests/instructions" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">Submit Guest Ideas</h3>
+      <p class="card-summary">原文未提供摘要，请点击链接查看详情。</p>
+      <div class="card-meta">
+        <span class="source">NVIDIA AI Podcast</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://ai-podcast.nvidia.com" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">内容摘要：</span>原文未提供摘要，请点击链接查看详情。</p><p><span class="analysis-label">信息核验：</span>以上内容来自原始页面的标题与摘要，重要结论请以原文为准。</p><p class="verdict">阅读建议：点击原文查看完整上下文。</p></div></div>
+    </article></div>
+    </section>
+    <section class="domain-section" data-domain>
+      <button class="domain-header" type="button" data-domain-toggle aria-expanded="false">
+        <span class="domain-title">效率与数码生活<small>iphone / ipad / mac</small></span>
+        <span class="domain-actions"><span class="count">3 篇</span><span class="arrow">▼</span></span>
+      </button>
+      <div class="domain-body">
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标 少数派00382289 10:13 Matrix精选</h3>
+      <p class="card-summary">少数派 App+1 栏目介绍 TypingVE，标题称可用 Vim 或 Emacs 的方式全局移动光标；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121562" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>少数派 App+1 栏目的标题介绍 TypingVE，并称其支持用 Vim 或 Emacs 的方式全局移动光标。</p><p><span class="analysis-label">用户影响：</span>对已熟悉 Vim/Emacs 键位的用户，可能减少在应用间切换时的操作不一致；具体体验待验证。</p><p><span class="analysis-label">待验证事项：</span>支持平台、系统权限要求、价格与配置方式，原始摘要未提供。</p><p><span class="analysis-label">价值判断：</span>这是面向特定键位习惯人群的效率工具，是否值得安装取决于兼容性与稳定性。</p><p class="verdict">切中 Vim/Emacs 用户的跨应用操作习惯，但功能边界和实际体验需看原文。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 Matrix机器人 昨天 17:03</h3>
+      <p class="card-summary">少数派社区速递第172期，标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等话题；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/121846" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>标题列出徕卡Q2 Monochrom、国行Apple智能与派友AI账单等内容，属于社区速递第172期。</p><p><span class="analysis-label">内容边界：</span>原始摘要未提供相机评测、Apple智能功能范围或AI账单的具体结论。</p><p><span class="analysis-label">用户影响：</span>可据此定位数码生活话题，但购买或使用判断仍需完整文章。</p><p><span class="analysis-label">待验证事项：</span>国行Apple智能的可用功能、上线时间及限制在标题中未说明。</p><p class="verdict">速递适合当索引，具体体验与功能仍以原文为准。</p></div></div>
+    </article>
+    <article class="card" data-card tabindex="0">
+      <h3 class="card-title">App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你 JasonGO 昨天 10:39 Matrix精选</h3>
+      <p class="card-summary">少数派 App+1 栏目介绍 LightLog，标题称面向胶片摄影爱好者，把信息和日志放进手机；原始摘要未提供。</p>
+      <div class="card-meta">
+        <span class="source">少数派</span>
+        <time>2026-12-30 15:45（时间近似）</time>
+        <a class="link-btn" href="https://sspai.com/post/120982" target="_blank" rel="noopener noreferrer">原文 →</a>
+      </div>
+      <div class="card-body"><div class="deep-analysis"><p><span class="analysis-label">核心事实：</span>少数派 App+1 栏目标题介绍 LightLog，并称其把信息和日志放进手机，面向热爱胶片摄影的用户。</p><p><span class="analysis-label">用户影响：</span>可能为胶片拍摄记录与后期整理提供移动端载体，但记录字段、导出方式和协作能力未提供。</p><p><span class="analysis-label">待验证事项：</span>应用平台、收费模式、数据备份与是否支持胶片元数据，原始摘要未提供。</p><p><span class="analysis-label">价值判断：</span>属于垂直兴趣工具，价值高低取决于记录流程是否比纸笔或表格更省事。</p><p class="verdict">面向胶片摄影的小众记录工具，定位清楚，但实用性和数据能力待原文确认。</p></div></div>
+    </article></div>
+    </section></section>
+    <section class="section failures"><h2>来源异常 / 抓取失败</h2><ul><li><strong>新智元</strong>未发现 RSS，按首页排序近似选取</li><li><strong>机器之心</strong>未发现 RSS，按首页排序近似选取</li><li><strong>极客公园</strong>HTTPError: 403 Client Error: Forbidden for url: https://www.geekpark.net/</li><li><strong>钛媒体</strong>未发现 RSS，按首页排序近似选取</li><li><strong>智东西</strong>未发现 RSS，按首页排序近似选取</li><li><strong>雷峰网</strong>HTTPError: 403 Client Error: Forbidden for url: https://www.leiphone.com/</li><li><strong>36氪</strong>未发现 RSS，按首页排序近似选取</li><li><strong>虎嗅</strong>ConnectionError: HTTPSConnectionPool(host=&#x27;www.huxiu.com&#x27;, port=443): Read timed out.</li><li><strong>少数派</strong>未发现 RSS，按首页排序近似选取</li><li><strong>TWIML</strong>未发现 RSS，按首页排序近似选取</li><li><strong>Lex Fridman</strong>未发现 RSS，按首页排序近似选取</li><li><strong>Practical AI</strong>未发现 RSS，按首页排序近似选取</li><li><strong>AI in Business</strong>RuntimeError: 站点重定向到了非预期域名 rss.libsyn.com</li><li><strong>AI Today</strong>HTTPError: 403 Client Error: Forbidden for url: https://www.pmi.org/ai-today-podcast</li><li><strong>Data Skeptic</strong>未发现 RSS，按首页排序近似选取</li><li><strong>NVIDIA AI Podcast</strong>未发现 RSS，按首页排序近似选取</li><li><strong>DeepSeek AI 分析</strong>JSONDecodeError: Expecting value: line 1 column 1 (char 0)；已回退到规则摘要</li></ul></section>
+    <footer>生成时间：2026-12-30 15:45 Asia/Shanghai · 内容来自公开信息，摘要仅供参考</footer>
+  </main>
+  <script>
+    document.querySelectorAll('[data-card]').forEach(card=>{
+      const toggle=()=>{const opening=!card.classList.contains('expanded');document.querySelectorAll('[data-card].expanded').forEach(x=>x.classList.remove('expanded'));if(opening)card.classList.add('expanded')};
+      card.addEventListener('click',e=>{if(!e.target.closest('a'))toggle()});
+      card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+    });
+    document.querySelectorAll('[data-domain-toggle]').forEach(button=>button.addEventListener('click',()=>{const section=button.closest('[data-domain]');section.classList.toggle('open');button.setAttribute('aria-expanded',section.classList.contains('open'))}));
+  </script>
+</body>
+</html>
